@@ -1,0 +1,2 @@
+@model TicketStatus
+@{ ViewData["Title"]="Editar estado"; }<h1>Editar estado</h1><form asp-action="Edit" asp-route-id="@Model.Id" method="post"><input type="hidden" asp-for="Id"/><input asp-for="Name" class="form-control"/><button class="btn btn-primary mt-2">Guardar</button></form>

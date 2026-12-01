@@ -1,0 +1,2 @@
+@model IEnumerable<Ticket>
+@{ ViewData["Title"]="Mis tickets"; }<h1>Mis tickets</h1><a asp-action="CreateUserTicket" class="btn btn-primary">Nuevo ticket</a><table class="table"><tr><th>Número</th><th>Título</th><th>Estado</th><th>Prioridad</th></tr>@foreach(var t in Model){<tr><td><a asp-action="Details" asp-route-id="@t.Id">@t.TicketNumber</a></td><td>@t.Title</td><td>@t.Status?.Name</td><td>@t.Priority?.Name</td></tr>}</table>

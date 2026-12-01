@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-4">UserRoles</h1>
+    <p class="lead">Sistema de gestión de usuarios y tickets</p>
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <p>Sesión iniciada como <strong>@User.Identity.Name</strong>.</p>
+        @if (User.IsInRole("Admin"))
+        {
+            <a class="btn btn-danger btn-lg me-2" asp-controller="Home" asp-action="Admin">Modo administrador</a>
+            <a class="btn btn-primary btn-lg" asp-controller="Ticket" asp-action="Index">Gestionar tickets</a>
+        }
+        else if (User.IsInRole("User"))
+        {
+            <a class="btn btn-primary btn-lg" asp-controller="Ticket" asp-action="MyTickets">Modo usuario</a>
+        }
+    }
+    else
+    {
+        <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
+            <a class="btn btn-primary btn-lg px-4" asp-controller="Account" asp-action="Login">Iniciar sesión como usuario</a>
+            <a class="btn btn-danger btn-lg px-4" asp-controller="Account" asp-action="Login">Iniciar sesión como administrador</a>
+        </div>
+        <p class="mt-3">¿No tienes cuenta? <a asp-controller="Account" asp-action="Register">Registrarse</a></p>
+    }
+</div>

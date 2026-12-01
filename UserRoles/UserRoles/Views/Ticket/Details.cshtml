@@ -1,0 +1,2 @@
+@model Ticket
+@{ ViewData["Title"]="Detalle"; }<h1>@Model.TicketNumber</h1><dl><dt>Título</dt><dd>@Model.Title</dd><dt>Descripción</dt><dd>@Model.Description</dd><dt>Estado</dt><dd>@Model.Status?.Name</dd><dt>Prioridad</dt><dd>@Model.Priority?.Name</dd><dt>Asignado</dt><dd>@Model.AssignedTo?.Email</dd><dt>Creador</dt><dd>@Model.CreatedBy?.Email</dd><dt>Creado</dt><dd>@Model.CreatedAT</dd><dt>Vencimiento</dt><dd>@Model.DueDate</dd><dt>Resuelto por</dt><dd>@Model.ResolvedBy?.Email</dd><dt>Cerrado por</dt><dd>@Model.ClosedBy?.Email</dd></dl>

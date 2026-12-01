@@ -1,0 +1,2 @@
+@model TicketStatus
+@{ ViewData["Title"]="Nuevo estado"; }<h1>Nuevo estado</h1><form asp-action="Create" method="post"><div asp-validation-summary="ModelOnly"></div><input asp-for="Name" class="form-control"/><span asp-validation-for="Name"></span><button class="btn btn-primary mt-2">Guardar</button></form>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProgramaIA1.csproj" />
+  <Project Path="UserRoles/UserRoles/UserRoles.csproj" />
+</Solution>

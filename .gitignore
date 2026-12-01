@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# UserRoles build output
+UserRoles/UserRoles/bin/
+UserRoles/UserRoles/obj/
+
+# Local development data and secrets
+*.db
+*.mdf
+*.ldf
+appsettings.Local.json
+
+# OS files
+.DS_Store
+Thumbs.db

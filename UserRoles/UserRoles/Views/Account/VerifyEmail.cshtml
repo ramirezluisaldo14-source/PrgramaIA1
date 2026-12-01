@@ -1,0 +1,2 @@
+@model VerifyEmailViewModel
+@{ ViewData["Title"]="Verificar correo"; }<h1>Verificar correo</h1><form asp-action="VerifyEmail" method="post"><div asp-validation-summary="ModelOnly" class="text-danger"></div><input asp-for="Email" class="form-control" placeholder="Correo"/><span asp-validation-for="Email" class="text-danger"></span><button class="btn btn-primary mt-2">Continuar</button></form>
